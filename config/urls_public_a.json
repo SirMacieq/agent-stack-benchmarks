@@ -1,0 +1,22 @@
+{
+  "$comment": "Public, non-commercial Tier 1 targets. Each one can be reproduced with a plain `curl`. Liveness is checked by scripts/check_urls.py before every commit.",
+  "set": "public_a",
+  "max_urls": 15,
+  "urls": [
+    { "id": "py-asyncio",        "url": "https://docs.python.org/3/library/asyncio.html",                     "category": "docs",        "js_required": false },
+    { "id": "mdn-http-status",   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",          "category": "docs",        "js_required": false },
+    { "id": "wiki-web-scraping", "url": "https://en.wikipedia.org/wiki/Web_scraping",                        "category": "open_portal", "js_required": false },
+    { "id": "rfc9110",           "url": "https://www.rfc-editor.org/rfc/rfc9110.html",                       "category": "standards",   "js_required": false },
+    { "id": "quotes-js",         "url": "https://quotes.toscrape.com/js/",                                    "category": "spa_test",    "js_required": true  },
+    { "id": "quotes-scroll",     "url": "https://quotes.toscrape.com/scroll",                                 "category": "spa_test",    "js_required": true  },
+    { "id": "books-toscrape",    "url": "https://books.toscrape.com/",                                        "category": "static_test", "js_required": false },
+    { "id": "scrapethissite-ajax","url": "https://www.scrapethissite.com/pages/ajax-javascript/",             "category": "spa_test",    "js_required": true  },
+    { "id": "react-learn",       "url": "https://react.dev/learn",                                            "category": "docs",        "js_required": false },
+    { "id": "vue-intro",         "url": "https://vuejs.org/guide/introduction.html",                          "category": "docs",        "js_required": false },
+    { "id": "k8s-overview",      "url": "https://kubernetes.io/docs/concepts/overview/",                      "category": "docs",        "js_required": false },
+    { "id": "postgres-tutorial", "url": "https://www.postgresql.org/docs/current/tutorial-start.html",        "category": "docs",        "js_required": false },
+    { "id": "rust-book",         "url": "https://doc.rust-lang.org/book/ch01-00-getting-started.html",        "category": "docs",        "js_required": false },
+    { "id": "gnu-free-sw",       "url": "https://www.gnu.org/philosophy/free-sw.html",                        "category": "open_portal", "js_required": false },
+    { "id": "webscraper-ecom",   "url": "https://webscraper.io/test-sites/e-commerce/allinone",               "category": "spa_test",    "js_required": true  }
+  ]
+}
