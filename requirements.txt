@@ -1,0 +1,8 @@
+# Minimal deps to reproduce the Layer 2 (Web-Data & Scraping APIs) benchmark.
+#   python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+#   python harnesses/bench_layer2_scraping.py --dry-run
+httpx>=0.27
+trafilatura>=1.12
+python-dotenv>=1.0
+# Optional: local crawl4ai baseline (needs `playwright install chromium`)
+# crawl4ai>=0.4
