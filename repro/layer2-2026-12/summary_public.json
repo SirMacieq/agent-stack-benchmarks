@@ -1,0 +1,816 @@
+{
+  "schema_version": "1.0",
+  "harness_version": "3.2.0",
+  "slug": "layer2-2026-12",
+  "generated_at": "2026-11-29T13:46:28+00:00",
+  "canonical_report_url": "https://agentstackbench.com/benchmarks/layer2-2026-12",
+  "interactive_calculator_url": "https://agentstackbench.com/calculator",
+  "meta": {
+    "slug": "layer2-2026-12",
+    "run_date": "2026-11-29",
+    "layer": "layer2_web_data_scraping",
+    "total_urls_tier1": 15,
+    "total_urls_tier2": 35,
+    "total_urls": 50,
+    "vendors_tier1": 7,
+    "vendors_tier2": 6,
+    "waf_categories": {
+      "Cloudflare": 12,
+      "DataDome": 8,
+      "Akamai": 8,
+      "Standard JS": 7
+    },
+    "min_words_threshold": 80,
+    "dry_run": false
+  },
+  "metric_definitions": {
+    "http_200_rate": "Requests where the API returned 200 and the target status was 200 (or not reported), divided by urls_completed.",
+    "valid_markdown_rate": "Requests the silent-failure detector classified as VALID, divided by urls_completed.",
+    "silent_failure_rate": "SILENT FAILURE responses divided by HTTP-200 responses (a 200 that carries a CAPTCHA, WAF page or empty content).",
+    "nominal_cost_per_1k_usd": "Total cost divided by urls_completed, times 1000 (what you pay per 1k requests).",
+    "effective_cost_per_1k_valid_usd": "Total cost divided by VALID responses, times 1000 (what you pay per 1k usable pages).",
+    "hidden_tax_multiplier": "effective_cost_per_1k_valid_usd divided by nominal_cost_per_1k_usd. The extra you pay for 200-OK pages that are CAPTCHA or junk.",
+    "advertised_cost_per_1k_usd": "Headline price: 1 base credit (or the vendor's base unit) times 1000, from pricing_assumptions_usd.",
+    "quota_exhausted_at_n": "Number of URLs completed when the vendor returned 402/429 quota or the budget cap was reached. null means the run finished.",
+    "cost_source": "Most frequent cost source: api_header | measured_usage | estimated_pricing."
+  },
+  "tiers": {
+    "tier1_plain_js": {
+      "label": "Tier 1: Plain + JS pages -> Markdown (all tools)",
+      "total_urls_target": 15,
+      "vendors": {
+        "zenrows": {
+          "vendor": "zenrows",
+          "name": "ZenRows",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Agentic free tier (5,000 credits/mo)",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 2781.4,
+          "p95_ms": 6608.1,
+          "p99_ms": 7249.5,
+          "http_200_rate": 0.8,
+          "valid_markdown_rate": 0.8,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 0.2,
+          "valid_count": 12,
+          "silent_failure_count": 0,
+          "hard_failure_count": 3,
+          "credit_unit": "credits",
+          "total_credits": 60.0,
+          "avg_credits_per_request": 4.0,
+          "total_cost_usd": 0.01656,
+          "advertised_cost_per_1k_usd": 0.276,
+          "nominal_cost_per_1k_usd": 1.104,
+          "effective_cost_per_1k_valid_usd": 1.38,
+          "hidden_tax_multiplier": 1.25,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 15
+          },
+          "bytes_downloaded": 1105848,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 2,
+              "valid_markdown_rate": 0.5
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 0,
+              "valid_markdown_rate": 0.0
+            }
+          }
+        },
+        "firecrawl": {
+          "vendor": "firecrawl",
+          "name": "Firecrawl",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free (1,000 credits)",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 1326.6,
+          "p95_ms": 2791.1,
+          "p99_ms": 3510.0,
+          "http_200_rate": 1.0,
+          "valid_markdown_rate": 1.0,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 0.0,
+          "valid_count": 15,
+          "silent_failure_count": 0,
+          "hard_failure_count": 0,
+          "credit_unit": "credits",
+          "total_credits": 15.0,
+          "avg_credits_per_request": 1.0,
+          "total_cost_usd": 0.01245,
+          "advertised_cost_per_1k_usd": 0.83,
+          "nominal_cost_per_1k_usd": 0.83,
+          "effective_cost_per_1k_valid_usd": 0.83,
+          "hidden_tax_multiplier": 1.0,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 15
+          },
+          "bytes_downloaded": 987199,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 4,
+              "valid_markdown_rate": 1.0
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "scrapingbee": {
+          "vendor": "scrapingbee",
+          "name": "ScrapingBee",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free trial (1,000 credits)",
+          "content_format": "html",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 3015.1,
+          "p95_ms": 7409.0,
+          "p99_ms": 9024.1,
+          "http_200_rate": 0.9333,
+          "valid_markdown_rate": 0.5333,
+          "silent_failure_rate": 0.4286,
+          "hard_failure_rate": 0.0667,
+          "valid_count": 8,
+          "silent_failure_count": 6,
+          "hard_failure_count": 1,
+          "credit_unit": "credits",
+          "total_credits": 75.0,
+          "avg_credits_per_request": 5.0,
+          "total_cost_usd": 0.0147,
+          "advertised_cost_per_1k_usd": 0.196,
+          "nominal_cost_per_1k_usd": 0.98,
+          "effective_cost_per_1k_valid_usd": 1.8375,
+          "hidden_tax_multiplier": 1.875,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 15
+          },
+          "bytes_downloaded": 2883195,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 4,
+              "valid_markdown_rate": 0.5714
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 1,
+              "valid_markdown_rate": 0.25
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 0,
+              "valid_markdown_rate": 0.0
+            }
+          }
+        },
+        "apify": {
+          "vendor": "apify",
+          "name": "Apify",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free ($5 monthly platform credit)",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 14960.3,
+          "p95_ms": 22365.3,
+          "p99_ms": 27365.5,
+          "http_200_rate": 1.0,
+          "valid_markdown_rate": 0.7333,
+          "silent_failure_rate": 0.2667,
+          "hard_failure_rate": 0.0,
+          "valid_count": 11,
+          "silent_failure_count": 4,
+          "hard_failure_count": 0,
+          "credit_unit": "compute_units",
+          "total_credits": 0.4866,
+          "avg_credits_per_request": 0.0324,
+          "total_cost_usd": 0.07655,
+          "advertised_cost_per_1k_usd": 8.0,
+          "nominal_cost_per_1k_usd": 5.1034,
+          "effective_cost_per_1k_valid_usd": 6.9591,
+          "hidden_tax_multiplier": 1.364,
+          "cost_source": "measured_usage",
+          "cost_sources": {
+            "measured_usage": 15
+          },
+          "bytes_downloaded": 1529330,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 5,
+              "valid_markdown_rate": 0.7143
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 2,
+              "valid_markdown_rate": 0.5
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "brightdata": {
+          "vendor": "brightdata",
+          "name": "Bright Data",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Agentic free tier: 5,000 credits/mo + $2 trial",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 2504.1,
+          "p95_ms": 5349.9,
+          "p99_ms": 6677.7,
+          "http_200_rate": 1.0,
+          "valid_markdown_rate": 0.8667,
+          "silent_failure_rate": 0.1333,
+          "hard_failure_rate": 0.0,
+          "valid_count": 13,
+          "silent_failure_count": 2,
+          "hard_failure_count": 0,
+          "credit_unit": "requests",
+          "total_credits": 15.0,
+          "avg_credits_per_request": 1.0,
+          "total_cost_usd": 0.0225,
+          "advertised_cost_per_1k_usd": 1.5,
+          "nominal_cost_per_1k_usd": 1.5,
+          "effective_cost_per_1k_valid_usd": 1.7308,
+          "hidden_tax_multiplier": 1.154,
+          "cost_source": "measured_usage",
+          "cost_sources": {
+            "measured_usage": 15
+          },
+          "bytes_downloaded": 943536,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 2,
+              "valid_markdown_rate": 0.5
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "jina": {
+          "vendor": "jina",
+          "name": "Jina Reader",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Keyless public endpoint (20 RPM)",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 2300.8,
+          "p95_ms": 9428.6,
+          "p99_ms": 15248.2,
+          "http_200_rate": 1.0,
+          "valid_markdown_rate": 0.9333,
+          "silent_failure_rate": 0.0667,
+          "hard_failure_rate": 0.0,
+          "valid_count": 14,
+          "silent_failure_count": 1,
+          "hard_failure_count": 0,
+          "credit_unit": "tokens",
+          "total_credits": 204479.0,
+          "avg_credits_per_request": 13631.9333,
+          "total_cost_usd": 0.010224,
+          "advertised_cost_per_1k_usd": 0.5,
+          "nominal_cost_per_1k_usd": 0.6816,
+          "effective_cost_per_1k_valid_usd": 0.7303,
+          "hidden_tax_multiplier": 1.071,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 15
+          },
+          "bytes_downloaded": 918126,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 3,
+              "valid_markdown_rate": 0.75
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "crawl4ai": {
+          "vendor": "crawl4ai",
+          "name": "Crawl4AI",
+          "tier": "tier1_plain_js",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Self-hosted (open source)",
+          "content_format": "markdown",
+          "total_urls_target": 15,
+          "urls_completed": 15,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 4905.6,
+          "p95_ms": 13440.7,
+          "p99_ms": 13850.2,
+          "http_200_rate": 0.9333,
+          "valid_markdown_rate": 0.9333,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 0.0667,
+          "valid_count": 14,
+          "silent_failure_count": 0,
+          "hard_failure_count": 1,
+          "credit_unit": "self_hosted",
+          "total_credits": null,
+          "avg_credits_per_request": null,
+          "total_cost_usd": 0.035135,
+          "advertised_cost_per_1k_usd": 6.08,
+          "nominal_cost_per_1k_usd": 2.3423,
+          "effective_cost_per_1k_valid_usd": 2.5096,
+          "hidden_tax_multiplier": 1.071,
+          "cost_source": "estimated_pricing",
+          "cost_sources": {
+            "estimated_pricing": 15
+          },
+          "bytes_downloaded": 2827886,
+          "by_category": {
+            "docs": {
+              "n": 7,
+              "valid": 6,
+              "valid_markdown_rate": 0.8571
+            },
+            "open_portal": {
+              "n": 2,
+              "valid": 2,
+              "valid_markdown_rate": 1.0
+            },
+            "standards": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            },
+            "spa_test": {
+              "n": 4,
+              "valid": 4,
+              "valid_markdown_rate": 1.0
+            },
+            "static_test": {
+              "n": 1,
+              "valid": 1,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        }
+      }
+    },
+    "tier2_waf_stealth": {
+      "label": "Tier 2: WAF-protected pages, JS + stealth proxy (WAF-bypass vendors only)",
+      "total_urls_target": 35,
+      "vendors": {
+        "zenrows": {
+          "vendor": "zenrows",
+          "name": "ZenRows",
+          "tier": "tier2_waf_stealth",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Agentic free tier (5,000 credits/mo)",
+          "content_format": "markdown",
+          "total_urls_target": 35,
+          "urls_completed": 35,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 7610.3,
+          "p95_ms": 43642.3,
+          "p99_ms": 54633.8,
+          "http_200_rate": 0.8857,
+          "valid_markdown_rate": 0.8,
+          "silent_failure_rate": 0.0968,
+          "hard_failure_rate": 0.1143,
+          "valid_count": 28,
+          "silent_failure_count": 3,
+          "hard_failure_count": 4,
+          "credit_unit": "credits",
+          "total_credits": 800.0,
+          "avg_credits_per_request": 22.8571,
+          "total_cost_usd": 0.2208,
+          "advertised_cost_per_1k_usd": 0.276,
+          "nominal_cost_per_1k_usd": 6.3086,
+          "effective_cost_per_1k_valid_usd": 7.8857,
+          "hidden_tax_multiplier": 1.25,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 34,
+            "estimated_pricing": 1
+          },
+          "bytes_downloaded": 1385619,
+          "by_category": {
+            "Cloudflare": {
+              "n": 12,
+              "valid": 9,
+              "valid_markdown_rate": 0.75
+            },
+            "DataDome": {
+              "n": 8,
+              "valid": 7,
+              "valid_markdown_rate": 0.875
+            },
+            "Akamai": {
+              "n": 8,
+              "valid": 5,
+              "valid_markdown_rate": 0.625
+            },
+            "Standard JS": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "firecrawl": {
+          "vendor": "firecrawl",
+          "name": "Firecrawl v2 (Default 48h Cache)",
+          "tier": "tier2_waf_stealth",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free (1,000 credits)",
+          "content_format": "markdown",
+          "total_urls_target": 35,
+          "urls_completed": 35,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 3761.5,
+          "p95_ms": 8783.8,
+          "p99_ms": 9841.5,
+          "http_200_rate": 0.9714,
+          "valid_markdown_rate": 0.9714,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 0.0286,
+          "valid_count": 34,
+          "silent_failure_count": 0,
+          "hard_failure_count": 1,
+          "credit_unit": "credits",
+          "total_credits": 35.0,
+          "avg_credits_per_request": 1.0,
+          "total_cost_usd": 0.02905,
+          "advertised_cost_per_1k_usd": 0.83,
+          "nominal_cost_per_1k_usd": 0.83,
+          "effective_cost_per_1k_valid_usd": 0.8544,
+          "hidden_tax_multiplier": 1.029,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 35
+          },
+          "bytes_downloaded": 1942605,
+          "by_category": {
+            "Cloudflare": {
+              "n": 12,
+              "valid": 11,
+              "valid_markdown_rate": 0.9167
+            },
+            "DataDome": {
+              "n": 8,
+              "valid": 8,
+              "valid_markdown_rate": 1.0
+            },
+            "Akamai": {
+              "n": 8,
+              "valid": 8,
+              "valid_markdown_rate": 1.0
+            },
+            "Standard JS": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "firecrawl_live": {
+          "vendor": "firecrawl_live",
+          "name": "Firecrawl v2 (Live, maxAge: 0)",
+          "tier": "tier2_waf_stealth",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free (1,000 credits)",
+          "content_format": "markdown",
+          "total_urls_target": 35,
+          "urls_completed": 35,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 5063.8,
+          "p95_ms": 10829.3,
+          "p99_ms": 16295.1,
+          "http_200_rate": 0.9429,
+          "valid_markdown_rate": 0.9429,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 0.0571,
+          "valid_count": 33,
+          "silent_failure_count": 0,
+          "hard_failure_count": 2,
+          "credit_unit": "credits",
+          "total_credits": 34.0,
+          "avg_credits_per_request": 0.9714,
+          "total_cost_usd": 0.02822,
+          "advertised_cost_per_1k_usd": 0.83,
+          "nominal_cost_per_1k_usd": 0.8063,
+          "effective_cost_per_1k_valid_usd": 0.8552,
+          "hidden_tax_multiplier": 1.061,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "api_header": 34,
+            "estimated_pricing": 1
+          },
+          "bytes_downloaded": 2034198,
+          "by_category": {
+            "Cloudflare": {
+              "n": 12,
+              "valid": 11,
+              "valid_markdown_rate": 0.9167
+            },
+            "DataDome": {
+              "n": 8,
+              "valid": 7,
+              "valid_markdown_rate": 0.875
+            },
+            "Akamai": {
+              "n": 8,
+              "valid": 8,
+              "valid_markdown_rate": 1.0
+            },
+            "Standard JS": {
+              "n": 7,
+              "valid": 7,
+              "valid_markdown_rate": 1.0
+            }
+          }
+        },
+        "scrapingbee": {
+          "vendor": "scrapingbee",
+          "name": "ScrapingBee",
+          "tier": "tier2_waf_stealth",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Free trial (1,000 credits)",
+          "content_format": "html",
+          "total_urls_target": 35,
+          "urls_completed": 35,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 7782.8,
+          "p95_ms": 45350.3,
+          "p99_ms": 53397.1,
+          "http_200_rate": 0.6857,
+          "valid_markdown_rate": 0.6286,
+          "silent_failure_rate": 0.0833,
+          "hard_failure_rate": 0.3143,
+          "valid_count": 22,
+          "silent_failure_count": 2,
+          "hard_failure_count": 11,
+          "credit_unit": "credits",
+          "total_credits": 675.0,
+          "avg_credits_per_request": 19.2857,
+          "total_cost_usd": 0.1323,
+          "advertised_cost_per_1k_usd": 0.196,
+          "nominal_cost_per_1k_usd": 3.78,
+          "effective_cost_per_1k_valid_usd": 6.0136,
+          "hidden_tax_multiplier": 1.591,
+          "cost_source": "api_header",
+          "cost_sources": {
+            "estimated_pricing": 6,
+            "api_header": 29
+          },
+          "bytes_downloaded": 33588974,
+          "by_category": {
+            "Cloudflare": {
+              "n": 12,
+              "valid": 10,
+              "valid_markdown_rate": 0.8333
+            },
+            "DataDome": {
+              "n": 8,
+              "valid": 4,
+              "valid_markdown_rate": 0.5
+            },
+            "Akamai": {
+              "n": 8,
+              "valid": 4,
+              "valid_markdown_rate": 0.5
+            },
+            "Standard JS": {
+              "n": 7,
+              "valid": 4,
+              "valid_markdown_rate": 0.5714
+            }
+          }
+        },
+        "apify": {
+          "vendor": "apify",
+          "name": "Apify",
+          "tier": "tier2_waf_stealth",
+          "status": "incomplete",
+          "stop_reason": "quota_402",
+          "plan_tier_tested": "Free ($5 monthly platform credit)",
+          "content_format": "markdown",
+          "total_urls_target": 35,
+          "urls_completed": 2,
+          "quota_exhausted_at_n": 2,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "http_200_rate": 0.0,
+          "valid_markdown_rate": 0.0,
+          "silent_failure_rate": 0.0,
+          "hard_failure_rate": 1.0,
+          "valid_count": 0,
+          "silent_failure_count": 0,
+          "hard_failure_count": 2,
+          "credit_unit": "compute_units",
+          "total_credits": 0.0,
+          "avg_credits_per_request": 0.0,
+          "total_cost_usd": 0.0,
+          "advertised_cost_per_1k_usd": 8.0,
+          "nominal_cost_per_1k_usd": 0.0,
+          "effective_cost_per_1k_valid_usd": null,
+          "hidden_tax_multiplier": null,
+          "cost_source": "estimated_pricing",
+          "cost_sources": {
+            "estimated_pricing": 2
+          },
+          "bytes_downloaded": 0,
+          "by_category": {
+            "Cloudflare": {
+              "n": 2,
+              "valid": 0,
+              "valid_markdown_rate": 0.0
+            }
+          }
+        },
+        "brightdata": {
+          "vendor": "brightdata",
+          "name": "Bright Data",
+          "tier": "tier2_waf_stealth",
+          "status": "complete",
+          "stop_reason": null,
+          "plan_tier_tested": "Agentic free tier: 5,000 credits/mo + $2 trial",
+          "content_format": "markdown",
+          "total_urls_target": 35,
+          "urls_completed": 35,
+          "quota_exhausted_at_n": null,
+          "p50_ms": 2803.6,
+          "p95_ms": 53557.3,
+          "p99_ms": 58046.4,
+          "http_200_rate": 0.7143,
+          "valid_markdown_rate": 0.6857,
+          "silent_failure_rate": 0.04,
+          "hard_failure_rate": 0.2857,
+          "valid_count": 24,
+          "silent_failure_count": 1,
+          "hard_failure_count": 10,
+          "credit_unit": "requests",
+          "total_credits": 30.0,
+          "avg_credits_per_request": 0.8571,
+          "total_cost_usd": 0.045,
+          "advertised_cost_per_1k_usd": 1.5,
+          "nominal_cost_per_1k_usd": 1.2857,
+          "effective_cost_per_1k_valid_usd": 1.875,
+          "hidden_tax_multiplier": 1.458,
+          "cost_source": "measured_usage",
+          "cost_sources": {
+            "measured_usage": 30,
+            "estimated_pricing": 5
+          },
+          "bytes_downloaded": 854827,
+          "by_category": {
+            "Cloudflare": {
+              "n": 12,
+              "valid": 7,
+              "valid_markdown_rate": 0.5833
+            },
+            "DataDome": {
+              "n": 8,
+              "valid": 5,
+              "valid_markdown_rate": 0.625
+            },
+            "Akamai": {
+              "n": 8,
+              "valid": 6,
+              "valid_markdown_rate": 0.75
+            },
+            "Standard JS": {
+              "n": 7,
+              "valid": 6,
+              "valid_markdown_rate": 0.8571
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-harness:
+    name: Verify Harness & Repro Scripts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install minimal dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify Python syntax (py_compile)
+        run: python -m py_compile harnesses/bench_layer2_scraping.py scripts/check_urls.py
+
+      - name: Run deterministic --dry-run on public Basket A (zero secrets)
+        run: python harnesses/bench_layer2_scraping.py --dry-run --urls config/urls_public_a.json
+
+      - name: Verify bash syntax of public curl reproduction script
+        run: bash -n repro/layer2-2026-12/curl_repro.sh
