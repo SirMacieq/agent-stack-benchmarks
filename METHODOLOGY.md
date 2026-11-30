@@ -1,7 +1,7 @@
-# Layer 2 Methodology & Audit Protocol (`bench_layer2_scraping.py`)
+# AgentMark · Layer 2 Methodology & Audit Protocol (`bench_layer2_scraping.py`)
 
-Full empirical findings and sanitized failure logs: **[https://agentstackbench.com/benchmarks/layer2-2026-12](https://agentstackbench.com/benchmarks/layer2-2026-12)**  
-Interactive workload cost model: **[https://agentstackbench.com/calculator](https://agentstackbench.com/calculator)**
+Full empirical findings and sanitized failure logs: **[https://agentmark.tech/benchmarks/layer2-2026-12](https://agentmark.tech/benchmarks/layer2-2026-12)**  
+Interactive workload cost model: **[https://agentmark.tech/calculator](https://agentmark.tech/calculator)**
 
 ---
 

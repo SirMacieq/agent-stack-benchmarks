@@ -15,7 +15,7 @@ from pathlib import Path
 import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
-UA = "Mozilla/5.0 (compatible; AgentStackBench-LinkCheck/1.0; +https://github.com/)"
+UA = "Mozilla/5.0 (compatible; AgentMark-LinkCheck/1.0; +https://agentmark.tech)"
 
 
 def check(urls_path: Path, timeout: float) -> int:
