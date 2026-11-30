@@ -2,7 +2,7 @@
 
 # AgentMark — Layer 2 Benchmark Harness (Web-Data & Scraping APIs)
 
-**[Interactive TCO & Hybrid Routing Calculator →](https://agentmark.tech/calculator)** · **[Full Layer 2 Empirical Report (`layer2-2026-12`) →](https://agentmark.tech/benchmarks/layer2-2026-12)** · **[Methodology & Audit Rules →](METHODOLOGY.md)**
+**[Interactive TCO & Hybrid Routing Calculator →](https://agentmark.tech/calculator/)** · **[Full Layer 2 Empirical Report (`layer2-2026-12`) →](https://agentmark.tech/benchmarks/layer2-2026-12/)** · **[Head-to-Head API Comparisons →](https://agentmark.tech/compare/)** · **[Methodology & Audit Rules →](METHODOLOGY.md)**
 
 Open-source deterministic benchmark harness measuring **real cost per 1,000 VALID Markdown pages**, latency tails (`p50`/`p95`), and **Silent CAPTCHA Tax** (`HTTP 200` responses returning WAF interstitials or thin boilerplate) across commercial Web-Data & Scraping APIs for AI agents.
 
@@ -16,7 +16,7 @@ When we audited response headers on the cheapest Tier 2 entrant, we caught a **2
 | **Firecrawl v2 (Live, `maxAge: 0`)** | **$0.855** | 94.3% (33/35) | 5,064 ms / 10,829 ms | `0%` cache hits (`100%` live: 22 `stealth`, 12 `basic`, 1 DataDome 500); 34 credits billed for 34 fetches |
 | **Bright Data / ScrapingBee / ZenRows** | **$1.88 / $6.01 / $7.89** | 68.6% / 62.9% / 80.0% | 2.8–7.8 s / 43.6–53.6 s | **+25% to +59% Hidden Tax** from billed `HTTP 200` CAPTCHAs, `policy_20050` KYC gates, and `25x` proxy multipliers |
 
-> **Model your own traffic:** Compare pure Tier 1, pure Tier 2 WAF, and automated **Tier 1 → Tier 2 fallback routing** (with a live `maxAge: 0` vs `48h Cache` switch) in the **[TCO Calculator](https://agentmark.tech/calculator)**, or inspect all sanitized failure logs in the **[Layer 2 Report](https://agentmark.tech/benchmarks/layer2-2026-12)**.
+> **Model your own traffic:** Compare pure Tier 1, pure Tier 2 WAF, and automated **Tier 1 → Tier 2 fallback routing** (with a live `maxAge: 0` vs `48h Cache` switch) in the **[TCO Calculator](https://agentmark.tech/calculator/)**, or inspect all sanitized failure logs in the **[Layer 2 Report](https://agentmark.tech/benchmarks/layer2-2026-12/)**.
 
 ---
 
@@ -46,4 +46,4 @@ bash -n repro/layer2-2026-12/curl_repro.sh
 
 ## License
 
-Code and harness released under the [MIT License](LICENSE). Benchmark summaries are published under CC BY 4.0 with attribution to [AgentMark (agentmark.tech)](https://agentmark.tech).
+Code and harness released under the [MIT License](LICENSE). Benchmark summaries are published under CC BY 4.0 with attribution to [AgentMark (agentmark.tech)](https://agentmark.tech/).

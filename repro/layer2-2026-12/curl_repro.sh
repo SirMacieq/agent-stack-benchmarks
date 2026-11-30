@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
-# Reproduction commands for PUBLIC targets only. Export vendor keys first.
+# AgentMark Layer 2 (run: layer2-2026-12) — Sanitized curl Reproductions
+# Scope: STRICTLY Tier 1 (Basket A — config/urls_public_a.json, n=15 public targets).
+# Tier 2 (Basket B commercial WAF targets) is intentionally excluded to prevent vendor allowlisting.
+# Usage: export vendor API keys ($SCRAPINGBEE_API_KEY, $ZENROWS_API_KEY, $JINA_API_KEY,
+#        $APIFY_API_TOKEN, $BRIGHTDATA_API_KEY, $BRIGHTDATA_ZONE) before running individual commands.
+# Full report & Failure Inspector: https://agentmark.tech/benchmarks/layer2-2026-12/
 set -euo pipefail
 
 # scrapingbee | tier1_plain_js | HARD FAILURE | https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
